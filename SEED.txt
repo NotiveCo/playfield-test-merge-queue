@@ -1,1 +1,1 @@
-This is the seed file. Playfield's test harness resets main to this commit.
+This is the seed file of a throwaway test repo for Playfield.
